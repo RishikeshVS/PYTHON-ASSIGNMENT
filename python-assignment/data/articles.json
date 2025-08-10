@@ -1,0 +1,182 @@
+[
+  {
+    "title": "Election Results Announced",
+    "body": "The election results were announced today...",
+    "author": "Jane Doe",
+    "source": "BBC",
+    "tags": ["election", "politics"],
+    "timestamp": "2025-08-06T10:00:00",
+    "read_status": false
+  },
+  {
+    "title": "Tech Stocks Rise",
+    "body": "Today the stock market saw a rise in tech shares...",
+    "author": "John Smith",
+    "source": "CNN",
+    "tags": ["tech", "stocks"],
+    "timestamp": "2025-08-06T14:30:00",
+    "read_status": false
+  },
+  {
+    "title": "Heavy Rains Flood City",
+    "body": "Unseasonal rains caused flooding across the downtown...",
+    "author": "Ayesha Khan",
+    "source": "The Times",
+    "tags": ["weather", "disaster"],
+    "timestamp": "2025-08-05T08:45:00",
+    "read_status": true
+  },
+  {
+    "title": "NASA Announces Moon Mission",
+    "body": "NASA has scheduled a new mission to the moon...",
+    "author": "Chris Evans",
+    "source": "NASA News",
+    "tags": ["space", "nasa", "science"],
+    "timestamp": "2025-08-04T12:00:00",
+    "read_status": false
+  },
+  {
+    "title": "World Cup Final Highlights",
+    "body": "An intense final match concluded the World Cup...",
+    "author": "Alex Morgan",
+    "source": "ESPN",
+    "tags": ["sports", "football"],
+    "timestamp": "2025-08-07T19:00:00",
+    "read_status": true
+  },
+  {
+    "title": "Global Inflation Slows",
+    "body": "Global inflation rates are showing signs of stabilizing...",
+    "author": "Mei Ling",
+    "source": "Reuters",
+    "tags": ["economy", "finance"],
+    "timestamp": "2025-08-06T09:15:00",
+    "read_status": false
+  },
+  {
+    "title": "New iPhone Launched",
+    "body": "Apple has unveiled its latest iPhone model...",
+    "author": "Carlos Diaz",
+    "source": "TechCrunch",
+    "tags": ["tech", "apple", "mobile"],
+    "timestamp": "2025-08-07T11:30:00",
+    "read_status": false
+  },
+  {
+    "title": "Train Derailment Injures 25",
+    "body": "A passenger train derailed early this morning...",
+    "author": "Priya Raman",
+    "source": "Hindustan Times",
+    "tags": ["accident", "transport"],
+    "timestamp": "2025-08-06T07:20:00",
+    "read_status": true
+  },
+  {
+    "title": "Oil Prices Dip",
+    "body": "Crude oil prices dipped slightly after last week's rally...",
+    "author": "Sam Peterson",
+    "source": "Bloomberg",
+    "tags": ["oil", "markets"],
+    "timestamp": "2025-08-05T16:50:00",
+    "read_status": false
+  },
+  {
+    "title": "Olympics Opening Ceremony Tonight",
+    "body": "The 2025 Olympics will kick off with a grand ceremony...",
+    "author": "Naoko Tanaka",
+    "source": "NHK",
+    "tags": ["olympics", "sports", "events"],
+    "timestamp": "2025-08-08T18:00:00",
+    "read_status": false
+  },
+  {
+    "title": "Local Elections Next Week",
+    "body": "Municipal elections are scheduled for next Tuesday...",
+    "author": "Rahul Mehta",
+    "source": "Indian Express",
+    "tags": ["politics", "elections"],
+    "timestamp": "2025-08-03T10:00:00",
+    "read_status": false
+  },
+  {
+    "title": "AI Breakthrough in Healthcare",
+    "body": "A new AI tool can now detect diseases more accurately...",
+    "author": "Linda Park",
+    "source": "Scientific American",
+    "tags": ["ai", "healthcare", "technology"],
+    "timestamp": "2025-08-02T14:10:00",
+    "read_status": false
+  },
+  {
+    "title": "Massive Fire in Industrial Area",
+    "body": "A large fire broke out in the west industrial district...",
+    "author": "Tom Richards",
+    "source": "CNN",
+    "tags": ["fire", "disaster", "local"],
+    "timestamp": "2025-08-06T03:00:00",
+    "read_status": true
+  },
+  {
+    "title": "Green Energy Investments Surge",
+    "body": "Investments in renewable energy have hit a new high...",
+    "author": "Greta Wallace",
+    "source": "The Guardian",
+    "tags": ["energy", "climate", "finance"],
+    "timestamp": "2025-08-05T12:30:00",
+    "read_status": false
+  },
+  {
+    "title": "Famous Actor Retires from Film",
+    "body": "After 40 years, the legendary actor has announced retirement...",
+    "author": "Oliver Grant",
+    "source": "Hollywood Reporter",
+    "tags": ["entertainment", "celebrity"],
+    "timestamp": "2025-08-07T17:00:00",
+    "read_status": true
+  },
+  {
+    "title": "Bitcoin Reaches All-Time High",
+    "body": "Bitcoin prices hit a new record today amid global interest...",
+    "author": "Satoshi Nakamoto",
+    "source": "CoinDesk",
+    "tags": ["crypto", "bitcoin", "finance"],
+    "timestamp": "2025-08-08T01:00:00",
+    "read_status": false
+  },
+  {
+    "title": "Wildlife Reserve Opens to Public",
+    "body": "The new eco-park is now open for eco-tourism...",
+    "author": "Rina Das",
+    "source": "National Geographic",
+    "tags": ["environment", "wildlife"],
+    "timestamp": "2025-08-06T13:00:00",
+    "read_status": true
+  },
+  {
+    "title": "International Travel Resumes",
+    "body": "After months of restrictions, travel is now back on track...",
+    "author": "Elena Garcia",
+    "source": "Travel Weekly",
+    "tags": ["travel", "global", "policy"],
+    "timestamp": "2025-08-05T09:00:00",
+    "read_status": false
+  },
+  {
+    "title": "University Rankings Released",
+    "body": "QS has published the latest global university rankings...",
+    "author": "Michael Chu",
+    "source": "The Economist",
+    "tags": ["education", "ranking"],
+    "timestamp": "2025-08-08T06:15:00",
+    "read_status": false
+  },
+  {
+    "title": "New Law Passed in Parliament",
+    "body": "The parliament passed a new data privacy bill...",
+    "author": "Fatima Noor",
+    "source": "Al Jazeera",
+    "tags": ["law", "privacy", "government"],
+    "timestamp": "2025-08-07T15:00:00",
+    "read_status": false
+  }
+]
